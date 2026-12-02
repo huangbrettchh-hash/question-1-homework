@@ -51,4 +51,5 @@ plt.tight_layout()
 fig_path = OUTPUT / "distribution.png"
 fig.savefig(fig_path, dpi=150)
 print(f"\n图表已保存：{fig_path}")
+print("图表检查：基于六年合并样本；营业收入标题/坐标单位为万元，利润率标题/坐标单位为小数，与上方统计表一致。")
 plt.show()

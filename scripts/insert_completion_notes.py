@@ -12,8 +12,8 @@ TEXT = """## 任务完成说明（对应 CODEBUDDY.md 第 8 节）
 | --- | --- | --- | --- | --- |
 | 1 | 课件 PDF、五栏模板、04-3 参考答案包 | `CODEBUDDY.md`、`notes/`、`references/`、`.gitignore` | `outputs/input-summary.md`（5 字段、998 行、原文件未变） | 推送 GitHub 需仓库地址与本人身份 |
 | 2 | `data/` 四份原始表 | Notebook 输出 + `notes/task-brief.md` | 各表读入诊断、占位符/单位/取值/恒等式/键检查输出 | 单位不明 4 行、资产负值、员工异常、恒等式异常需回查来源 |
-| 3 | 第 2 小题清洗后的 `fin1`/`fin2`、`reg_clean`、`prof_clean` | `outputs/firm_year_panel.csv` | 拼接 6680→5025、键唯一、连接行数不变、未匹配 11/58、读回 5025×16 | 未匹配登记 11 行、未匹配属性 58 行保留缺失 |
-| 4 | `outputs/firm_year_panel.csv`（内存 `panel`） | `outputs/firm_year_metrics.csv` | 四项指标有效数 4707/4960/4799/3572；同比年份差校验；读回 5025×20 | 缺期或基础字段缺失时指标为缺失 |
+| 3 | 第 2 小题清洗后的 `fin1`/`fin2`、`reg_clean`、`prof_clean` | `outputs/firm_year_panel.csv` | 拼接 6680→5025、键唯一、两次连接行数与收入合计均不变、未匹配 11/58、读回 5025×16 且收入合计一致 | 未匹配登记 11 行、未匹配属性 58 行保留缺失 |
+| 4 | `outputs/firm_year_panel.csv`（内存 `panel`） | `outputs/firm_year_metrics.csv` | 四项指标有效数 4707/4960/4799/3572；同比年份差校验；读回 5025×20 且利润率均值一致 | 缺期或基础字段缺失时指标为缺失 |
 | 5 | `outputs/firm_year_metrics.csv`、两批原始财报文件 | `outputs/distribution.png`、Notebook 统计表 | 六年覆盖/缺失表、样本标准差 n−1、抽查 REP-E000081-2023-1 与 REP-E000002-2022-1 原值回查 | 缺失记录真实值无法估计，结论限于有效样本 |
 | 6 | 含行业与指标的 `metrics` | `outputs/sample_comparison.png`、Notebook 对比表 | 24 组行业利润率表、5 对相邻年份全/平衡样本表、2020 制造业差异最大 | 统计差异不能证明因果 |
 | 7 | 上述全部结果 + `outputs/report_data.json` | `outputs/企业经营分析报告.html`、本 Notebook | 重启内核顺序运行 12 个单元格全 ok；HTML 7 项数值核对一致；4 节 2 表 | 待推送 GitHub 并填写仓库/commit 链接 |

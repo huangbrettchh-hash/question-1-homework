@@ -46,3 +46,9 @@ print(f"\n已保存：{out_path}")
 print(f"读回检查：行数={back.height}，列数={back.width}，原表={metrics.height}×{metrics.width}")
 if back.height != metrics.height or back.width != metrics.width:
     raise ValueError("指标表读回不一致，停止。")
+orig_margin_mean = metrics.get_column("profit_margin").mean()
+back_margin_mean = back.get_column("profit_margin").cast(pl.Float64, strict=False).mean()
+print(f"关键数值核对：利润率均值 原表={orig_margin_mean:.6f}，读回={back_margin_mean:.6f}")
+if abs(orig_margin_mean - back_margin_mean) > 1e-6:
+    raise ValueError("指标表读回关键数值不一致，停止。")
+print("通过：读回行列数与关键数值均一致。")
