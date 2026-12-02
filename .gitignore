@@ -1,0 +1,16 @@
+# 课程原始数据：按题目要求留在本地，不上传 GitHub
+data/
+
+# 教师提供的课件材料：非本人成果，不上传
+经济金融机器学习/
+python-知识点微课-云盘-无视频(1).zip
+
+# 临时诊断产物（探查阶段使用，整理后不入库）
+_diagnose*.py
+_diagnosis*.txt
+_claude_rules.txt
+
+# Python 与 Notebook 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
