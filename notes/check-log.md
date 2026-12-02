@@ -42,6 +42,15 @@
 - **输出文件**：`distribution.png`、`sample_comparison.png`、两个 CSV、`input-summary.md`、`report_data.json`、HTML 报告齐全。
 - **清理**：移除 `_diagnose*.py/.txt`、`_test_*.py/.log`、`_check_outputs.*`、`_claude_rules.txt`、`_tables.txt` 与课件解压副本 `_04-3-ref/`。
 
+## 检查 7　迭代经验整理与保存（CODEBUDDY.md 第 6 节）
+
+- `notes/task-brief.md`：五栏齐全（目标/上下文/约束/验证/输出）。
+- `notes/plan.md`：30 项已勾选，2 项待 GitHub 推送；含停止条件。
+- `notes/ai-interactions.md`：8 条交互记录，含关键提问、AI 输出要点与人工核对结论。
+- `notes/check-log.md`：本文件，7 组检查，写清变化、依据与证据。
+- `notes/lessons.md`：7 条可复用经验；原 5 条“待验证”已按实际验证更新，新增校准经验 6、7。
+- `logs/run-log.md`：实际命令输出与 5 项失败记录，保留报错原文与修正方式。
+
 ## 待办
 
 - 推送 GitHub：需要仓库地址与本人 Git 身份（当前为单次临时身份）。
